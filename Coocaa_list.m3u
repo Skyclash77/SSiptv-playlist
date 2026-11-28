@@ -1258,11 +1258,18 @@ https://d2xz2v5wuvgur6.cloudfront.net/out/v1/6f5596513af749c19d0bcdac013dda3c/in
 #EXTINF:-1 tvg-id="Sportstars 4" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a4/Sportstars_4.png" group-title="Sports",Sportstars 4 ᴴᴰ
 https://d2xz2v5wuvgur6.cloudfront.net/out/v1/2fcc58ccec8c45e9aa094fb980eb642d/index.mpd
 
+#======================================================================= DAZN =========================================================================================================================#
 
-
-
-
-
+#EXTINF:-1 tvg-logo="https://i.imgur.com/crFHRVg.jpeg" group-title="DAZN SPORT",DAZN 1
+http://main.light-ott.net/play/live.php?mac=A0:BB:3E:02:3D:A8&stream=959377&extension=ts&play_token=ASDGBFexv9
+#EXTINF:-1 tvg-logo="https://i.imgur.com/crFHRVg.jpeg" group-title="DAZN SPORT",DAZN 2
+http://main.light-ott.net/play/live.php?mac=A0:BB:3E:02:3D:A8&stream=959381&extension=ts&play_token=m6CeJTiuXi
+#EXTINF:-1 tvg-logo="https://i.imgur.com/crFHRVg.jpeg" group-title="DAZN SPORT",DAZN 3
+http://main.light-ott.net/play/live.php?mac=A0:BB:3E:02:3D:A8&stream=959385&extension=ts&play_token=cPQiifmhKe
+#EXTINF:-1 tvg-logo="https://i.imgur.com/crFHRVg.jpeg" group-title="DAZN SPORT",DAZN 4
+http://main.light-ott.net/play/live.php?mac=A0:BB:3E:02:3D:A8&stream=959389&extension=ts&play_token=oY1sjQq8DL
+#EXTINF:-1 tvg-logo="https://i.imgur.com/crFHRVg.jpeg" group-title="DAZN SPORT",DAZN 5
+http://main.light-ott.net/play/live.php?mac=A0:BB:3E:02:3D:A8&stream=959393&extension=ts&play_token=AtbMrdCiFY
 
 #======================================================================= BERITA =========================================================================================================================#
 
